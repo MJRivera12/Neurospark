@@ -1,4 +1,4 @@
-# Neurospark, created by Michael J. Rivera -- For easier Neuroscience!
+# Neurospark
 
 **Neurospark** is a Python package for high-level, customizable 3D visualization and sampling of neuron morphologies — going beyond the limitations of NEUROM.
 
